@@ -1,0 +1,10 @@
+_mksh_prompt() {
+	if [[ $PWD == $HOME ]]; then
+		print -n '% '
+	else
+		print -n "$PWD % "
+	fi
+}
+
+PS1='${ _mksh_prompt;}'
+export PATH="${PATH}:${HOME}/.local/bin"

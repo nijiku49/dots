@@ -1,0 +1,18 @@
+* {
+	border: none;
+	border-radius: 0;
+	font-family: "GoMono Nerd Font Mono";
+	font-size: 16px;
+	min-height: 0;
+}
+
+window#waybar {
+	background-color: #f6f6f1;
+	color: #272819;
+	border: 4px solid #e1ded2
+}
+
+#battery {
+	margin-right: 25px;
+}
+
